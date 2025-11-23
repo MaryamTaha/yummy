@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-black text-white">
+    <!-- spinner icon -->
+    <div
+      id="spinner"
+      class="position-fixed top-50 start-50 translate-middle d-none"
+      style="z-index: 10000"
+    >
+      <div class="spinner-border text-light" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+    <!-- side navbar -->
+    <div class="side-nav d-flex min-vh-100 position-fixed top-0 z-1">
+      <div
+        class="nav-tab bg-black container py-3 d-flex flex-column justify-content-between"
+      >
+        <div class="links">
+          <ul class="list-unstyled overflow-hidden">
+            <li class="py-2 ps-3 cursor-pointer position-relative">Search</li>
+            <li class="py-2 ps-3 cursor-pointer position-relative">
+              Categories
+            </li>
+            <li class="py-2 ps-3 cursor-pointer position-relative">Area</li>
+            <li class="py-2 ps-3 cursor-pointer position-relative">
+              Ingredients
+            </li>
+            <li class="py-2 ps-3 cursor-pointer position-relative">
+              Contact Us
+            </li>
+          </ul>
+        </div>
+        <div class="footer">
+          <div class="icons">
+            <i class="fa-brands fa-facebook-f cursor-pointer"></i>
+            <i class="fa-brands fa-twitter cursor-pointer"></i>
+            <i class="fa-solid fa-globe cursor-pointer"></i>
+          </div>
+          <div class="foot-text">
+            <p>Copyright Â© 2019 All Rights Reserved.</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="nav-header bg-white text-black d-flex flex-column py-4 px-2 justify-content-between align-items-center"
+      >
+        <img class="logo" src="images/logo.png" alt="Yummy logo" />
+        <i class="fa-solid fa-bars fs-3 cursor-pointer"></i>
+        <div>
+          <i class="fa-solid fa-globe cursor-pointer"></i>
+          <i class="fa-solid fa-share-nodes cursor-pointer"></i>
+        </div>
+      </div>
+    </div>
+    <!-- main section -->
+    <main class="home d-none">
+      <div class="container py-5">
+        <div class="row g-4"></div>
+      </div>
+    </main>
+
+    <!-- meal details -->
+    <div class="details d-none">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-md-4">
+            <div class="det-img">
+              <img class="w-100 rounded-3" src="" alt="" />
+              <h3 class="text-white h2"></h3>
+            </div>
+          </div>
+
+          <div class="col-md-8">
+            <h3>Instructions</h3>
+            <p></p>
+
+            <h2>Area : <span></span></h2>
+            <h2>Category : <span></span></h2>
+
+            <h2>Recipes :</h2>
+            <ul class="list-unstyled d-flex g-3 flex-wrap"></ul>
+
+            <h2 class="mb-4">Tags :</h2>
+            <div class="tags mb-3"></div>
+
+            <div class="btns py-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- category section -->
+    <div class="category d-none">
+      <div class="container py-5">
+        <div class="row" id="categoriesRow"></div>
+      </div>
+    </div>
+    <!-- Area section -->
+    <div class="area">
+      <div class="container py-5">
+        <div class="row"></div>
+      </div>
+    </div>
+    <!-- Ingredients section -->
+    <div class="ingredients">
+      <div class="container py-5">
+        <div class="row"></div>
+      </div>
+    </div>
+    <!-- contact us -->
+    <div
+      class="contact min-vh-100 d-flex justify-content-center align-items-center d-none"
+    >
+      <div class="container px-5 mx-auto text-center w-75">
+        <div class="row g-4 mb-3">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Your Name"
+              aria-label="First name"
+            />
+            <div class="alert w-100 alert-danger mt-2 d-none">
+              Special characters and numbers not allowed
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Enter Your Email"
+              aria-label="Last name"
+            />
+            <div class="alert w-100 alert-danger mt-2 d-none">
+              Email not valid *exemple@yyy.zzz
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Your Phone"
+              aria-label="Last name"
+            />
+            <div class="alert w-100 alert-danger mt-2 d-none">
+              Enter valid Phone Number
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="number"
+              class="form-control"
+              placeholder="Enter Your Age"
+              aria-label="Last name"
+            />
+            <div class="alert w-100 alert-danger mt-2 d-none">
+              Enter valid age
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="password"
+              class="form-control"
+              placeholder="Enter Your Password"
+              aria-label="Last name"
+            />
+            <div class="alert w-100 alert-danger mt-2 d-none">
+              Enter valid password *Minimum eight characters, at least one
+              letter and one number:*
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="password"
+              class="form-control"
+              placeholder="Repassword"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <button class="btn btn-outline-danger" disabled>Submit</button>
+      </div>
+    </div>
+    <!-- search section -->
+    <div class="search py-5 d-none">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <input
+              type="search"
+              class="form-control"
+              placeholder="Search By Name"
+              aria-label="First name"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="search"
+              class="form-control"
+              placeholder="Search By First Letter"
+              aria-label="Last name"
+            />
+          </div>
+        </div>
+        <div id="searchResults" class="row mt-4 g-3"></div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
